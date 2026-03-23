@@ -28,7 +28,6 @@ private:
     double num2{ 0.0 };
 };
 
-
 int main() {
     setlocale(LC_ALL, "RUSSIAN");
     Calculator c;
@@ -36,17 +35,17 @@ int main() {
     while (true) {
         bool success{ false };
         while (!success) {
-            std::cout << "Ââåäèòå num1: ";
+            std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ num1: ";
             std::cin >> tempN1;
             success = c.set_num1(tempN1);
-            if (!success) { std::cout << "Íåâåðíûé ââîä!\n"; }
+            if (!success) { std::cout << "ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ Ð²Ð²Ð¾Ð´!\n"; }
         }
         success = false;
         while (!success) {
-            std::cout << "Ââåäèòå num2: ";
+            std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ num2: ";
             std::cin >> tempN2;
             success = c.set_num2(tempN2);
-            if (!success) { std::cout << "Íåâåðíûé ââîä!\n"; }
+            if (!success) { std::cout << "ÐÐµÐ²ÐµÑ€Ð½Ñ‹Ð¹ Ð²Ð²Ð¾Ð´!\n"; }
         }
 
         std::cout << "num1 + num2 = " << c.add() << "\n" <<
